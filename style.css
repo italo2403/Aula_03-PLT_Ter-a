@@ -1,0 +1,62 @@
+/* css= folha de estilo em cascata */
+
+/* tag = p, h1, label....
+class = .NomeDaClasse = vários elementos iguais
+id = #NomeDoIdentificador= Não pode se repetir
+ */
+
+ /* seletor{
+    propriedade:valor
+ } */
+/* 
+
+ .container{
+display: flex;
+
+ }
+ .teste{
+    padding: 25px;
+ } */
+
+
+ /* body{
+    background-image: url(Captura\ de\ tela\ 2025-08-03\ 100614.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: black;
+ }
+ p{
+    color: #fff;
+    font-size: 30px;
+    font-family: cursive;
+ }
+ p:hover{
+   color: green ; 
+ }
+
+  */
+
+
+  nav{
+    text-align: center;
+    margin-top: 22px;
+    background-color: black;
+  }
+  a{
+    text-decoration: none;
+    padding: 12px;
+    font-size: 30px;
+    font-family: cursive;
+    color: #fff;
+  }
+  form{
+    margin-top: 120px;
+    text-align: center;
+    background-color: blue;
+    color: #fff;
+  }
+
+  p{
+    font-size: 120px;
+    color: black;
+  }
